@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-20)
+## Unreleased (2026-12-27)
 
 <section class="features">
 
@@ -16,13 +16,23 @@
 
 <!-- /.features -->
 
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`7adf3c5`](https://github.com/stdlib-js/stdlib/commit/7adf3c514c92227d4f02a1e2266832219bf98351) - floor non-integer `x` in `stats/base/dists/signrank/cdf` [(#17800)](https://github.com/stdlib-js/stdlib/pull/17800)
+
+</section>
+
+<!-- /.bug-fixes -->
+
 <section class="issues">
 
 ### Closed Issues
 
-This release closes the following issue:
+A total of 2 issues were closed in this release:
 
-[#3883](https://github.com/stdlib-js/stdlib/issues/3883)
+[#3883](https://github.com/stdlib-js/stdlib/issues/3883), [#17798](https://github.com/stdlib-js/stdlib/issues/17798)
 
 </section>
 
@@ -34,6 +44,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`7adf3c5`](https://github.com/stdlib-js/stdlib/commit/7adf3c514c92227d4f02a1e2266832219bf98351) - **fix:** floor non-integer `x` in `stats/base/dists/signrank/cdf` [(#17800)](https://github.com/stdlib-js/stdlib/pull/17800) _(by Muhammad Ammaad Tehseen)_
 -   [`f074c97`](https://github.com/stdlib-js/stdlib/commit/f074c9739d2bbaa20223ed50f2cfab344e7df946) - **refactor:** use `constants/float64/nan` in `stats/base/dists/signrank/cdf` [(#17671)](https://github.com/stdlib-js/stdlib/pull/17671) _(by Debojit Dey)_
 -   [`8f62240`](https://github.com/stdlib-js/stdlib/commit/8f622403b8f6ff3781a17dc7ceb077e341e91aa3) - **docs:** clean-up [(#16084)](https://github.com/stdlib-js/stdlib/pull/16084) _(by Philipp Burckhardt)_
 -   [`4b25135`](https://github.com/stdlib-js/stdlib/commit/4b2513556546cf3dfcc8fb9adb61d5dccaedbcbe) - **chore:** clean-up [(#13626)](https://github.com/stdlib-js/stdlib/pull/13626) _(by Philipp Burckhardt)_
@@ -50,11 +61,12 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 6 people contributed to this release. Thank you to the following contributors:
 
 -   Debojit Dey
 -   Dev Goel
 -   Mara Averick
+-   Muhammad Ammaad Tehseen
 -   Neeraj Pathak
 -   Philipp Burckhardt
 
